@@ -1,0 +1,373 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+body {
+    background: url(FONDO2.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* ===== CONFETI ===== */
+.confetti{
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+.confetti span{
+    
+    position: absolute;
+    top: -10%;
+    width: 10px;
+    height: 18px;
+    background-color: red;
+    opacity: 0.8;
+    animation: fall linear infinite;
+}
+
+.confetti span:nth-child(1){
+
+    left: 5%;
+    background: #ff0;
+    animation-duration: 6s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(2){
+
+    left: 15%;
+    background: #00f;
+    animation-duration: 9s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(3){
+
+    left: 25%;
+    background: #f00;
+    animation-duration: 7s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(4){
+
+    left: 35%;
+    background: #0f0;
+    animation-duration: 10s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(5){
+
+    left: 45%;
+    background: #ff69b4;
+    animation-duration: 8s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(6){
+
+    left: 55%;
+    background: #00ffff;
+    animation-duration: 11s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(7){
+
+    left: 65%;
+    background: #ffffff;
+    animation-duration: 9s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(8){
+
+    left: 75%;
+    background: #9400d3;
+    animation-duration: 7s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(9){
+
+    left: 85%;
+    background:#9400d3;
+    animation-duration: 12s;
+    width: 6px;
+    height: 12px;
+}
+.confetti span:nth-child(10){
+
+    left: 95%;
+    background: #ffd700;
+    animation-duration: 6s;
+    width: 6px;
+    height: 12px;
+}
+@keyframes fall {
+
+    0%{
+        transform: translateY(0) rotate(0deg);
+
+    }
+    100%{
+
+        transform: translateY(120vh) rotate(360deg);
+    }
+}
+
+
+@keyframes confetti {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(120vh); opacity: 0; }
+}
+
+
+
+/* ===== INICIO ===== */
+.inicio {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: black;
+}
+.inicio {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.recuadro{
+
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(10px);
+
+    border: 3px solid rgba(0,0,0,0.6);
+    border-radius: 20px;
+    
+    padding: 40px 60px;
+    text-align: center;
+
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+
+    animation: aparecer 1.5s ease
+}
+.recuadro h1{
+
+    font-size: 3rem;
+    color: white;
+    margin-bottom: 20px;
+}
+
+
+.inicio h1 {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0, 14px 18px rgba(0,0,0,0.1);
+    font-size: 3.5rem;
+    margin-bottom: 15px;
+    color: black;
+}
+
+    .inicio p {
+    background-color: white;
+    text-align: center;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0, 14px, 18px rgba(0,0,0,0.1);
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+.btn {
+    background: black;
+    color: #ff4f81;
+    padding: 15px 40px;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 1.2rem;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.15);
+}
+
+/* ===== HISTORIA ===== */
+.historia {
+    padding: 80px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 120px;
+}
+
+/* ===== MOMENTOS ===== */
+.momento {
+    max-width: 420px;
+    text-align: center;
+    animation: aparecer 5s ease;
+}
+
+.momento img {
+    width: 100%;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.3);
+}
+
+.momento p {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #8B3A62;
+    background: rgba(255,255,255,0.2);
+    padding: 15px;
+    border-radius: 15px;
+}
+
+/* ===== ANIMACIÓN ===== */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+/* ================= GLOBOS ANIMADOS ================= */
+/* ================= GLOBOS CONTINUOS ================= */
+.balloons {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.balloons span {
+    position: absolute;
+    bottom: -120px;
+
+    width: 65px;
+    height: 85px;
+
+    background: radial-gradient(
+        circle at 30% 30%,
+        rgba(255,255,255,0.8),
+        rgba(255,255,255,0.1) 40%,
+        currentColor 70%
+    );
+
+    border-radius: 50% 50% 45% 45%;
+
+    box-shadow:
+        inset -5px -10px 20px rgba(0,0,0,0.15),
+        inset 5px 5px 10px rgba(255,255,255,0.4),
+        0 15px 25px rgba(0,0,0,0.25);
+
+    animation:
+        floatUp linear infinite,
+        balloonSwing 6s ease-in-out infinite;
+
+    opacity: 1;
+}
+
+
+.balloons span:nth-child(1) {
+    left: 10%;
+    background: #ff4d6d;
+    animation-duration: 12s;
+}
+
+.balloons span:nth-child(2) {
+    left: 25%;
+    background: #ffd166;
+    animation-duration: 15s;
+}
+
+.balloons span:nth-child(3) {
+    left: 40%;
+    background: #4dabf7;
+    animation-duration: 18s;
+}
+
+.balloons span:nth-child(4) {
+    left: 55%;
+    background: #63e6be;
+    animation-duration: 14s;
+}
+
+.balloons span:nth-child(5) {
+    left: 70%;
+    background: #f783ac;
+    animation-duration: 20s;
+}
+
+.balloons span:nth-child(6) {
+    left: 85%;
+    background: #845ef7;
+    animation-duration: 16s;
+}
+
+.balloons span:nth-child(7) {
+    left: 95%;
+    background: #ffa94d;
+    animation-duration: 13s;
+}
+.balloons span::after {
+    content: "";
+    position: absolute;
+
+    width: 2px;
+    height: 50px;
+
+    background: rgba(255,255,255,0.7);
+
+    top: 80px;
+    left: 50%;
+
+    transform-origin: top;
+    transform: translateX(-50%) rotate(10deg);
+
+    border-radius: 50%;
+
+    animation: ropeSwing 4s ease-in-out infinite;
+}
+
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0);
+    }
+    100% {
+        transform: translateY(-140vh);
+    }
+}
+@keyframes ropeSwing {
+    0%   { transform: translateX(-50%) rotate(8deg); }
+    50%  { transform: translateX(-50%) rotate(-8deg); }
+    100% { transform: translateX(-50%) rotate(8deg); }
+}
